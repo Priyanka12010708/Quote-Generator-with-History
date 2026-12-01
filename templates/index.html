@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Inspiration | Quote Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="hero">
+        <div class="brand">✦ DAILY INSPIRATION</div>
+        <div class="hero-content">
+            <span class="eyebrow">A LITTLE INSPIRATION EVERY DAY</span>
+            <h1>Words That<br>Inspire You.</h1>
+            <p>Discover meaningful quotes and keep your favourite moments in history.</p>
+            <a href="#generator" class="hero-btn">Explore Quotes ↓</a>
+        </div>
+    </header>
+
+    <main class="container" id="generator">
+        <section class="section-heading">
+            <span class="eyebrow">YOUR DAILY DOSE OF WISDOM</span>
+            <h2>Random Quote Generator</h2>
+            <p>Click below to discover a new thought.</p>
+        </section>
+
+        <section class="quote-box">
+            <div class="quote-symbol">“</div>
+            <p id="quoteText">Your next inspiration is waiting...</p>
+            <h3 id="quoteAuthor">— Unknown</h3>
+            <button id="generateBtn">✦ Generate New Quote</button>
+            <p id="status" role="status"></p>
+        </section>
+
+        <section class="history-section">
+            <div class="history-heading">
+                <div>
+                    <span class="eyebrow">YOUR COLLECTION</span>
+                    <h2>Quote History</h2>
+                    <p>All your previously generated quotes.</p>
+                </div>
+                <button id="clearBtn" class="clear-btn">Clear History</button>
+            </div>
+
+            <div id="historyList">
+                <p class="empty">Your quote history will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>✦ DAILY INSPIRATION</h3>
+        <p>Collect thoughts. Create inspiration.</p>
+        <small>Powered by Python, Flask, SQLite and External API</small>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
